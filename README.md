@@ -1,3 +1,13 @@
+# Explanation on using lock kubernetes on docker desktop
+
+<img width="1993" height="804" alt="711582221-f51dc64d-4774-462a-a4fe-bd0dbfc46e7a" src="https://github.com/user-attachments/assets/b849a863-163f-46d7-8c5d-b3c60307f61d" />
+<img width="1523" height="1661" alt="711582401-f331b76d-dd50-414a-a157-b257f3350c46" src="https://github.com/user-attachments/assets/faea5cd9-9910-4edb-800f-f245968424ef" />
+<img width="3186" height="1622" alt="711582553-25701c98-f947-4256-aa76-c69f538a4738" src="https://github.com/user-attachments/assets/e2524492-a060-46ad-89a4-c4e85e41fd0c" />
+<img width="3192" height="1630" alt="711582796-a57eaad4-cf56-4eff-86f4-479805e68c8a" src="https://github.com/user-attachments/assets/e55c2432-9629-4a7f-a882-3beb565306d8" />
+
+  Since my subscription has regional restriction on deploying the nodes of kubernetes, I could not deploy kubernete service. As request in lab 6, I was allowed to use local kubernetes on docker desktop.
+
+
 # Task 2 – Azure Managed Services
 
 Azure Cosmos DB for MongoDB
