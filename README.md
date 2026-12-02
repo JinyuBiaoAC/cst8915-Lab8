@@ -5,8 +5,11 @@
 <img width="3186" height="1622" alt="711582553-25701c98-f947-4256-aa76-c69f538a4738" src="https://github.com/user-attachments/assets/e2524492-a060-46ad-89a4-c4e85e41fd0c" />
 <img width="3192" height="1630" alt="711582796-a57eaad4-cf56-4eff-86f4-479805e68c8a" src="https://github.com/user-attachments/assets/e55c2432-9629-4a7f-a882-3beb565306d8" />
 
-  Since my subscription has regional restriction on deploying the nodes of kubernetes, I could not deploy kubernete service. As request in lab 6, I was allowed to use local kubernetes on docker desktop.
+  Due to regional and VM quota restrictions on my Azure for Students subscription, I was unable to deploy an Azure Kubernetes Service (AKS) cluster with the required worker nodes, as shown in the screenshots above.
 
+  Since I was previously allowed to use local Kubernetes on Docker Desktop for Lab 6, I followed the same approach for Lab 8.
+
+  I created a local Kubernetes cluster with one control plane and two worker nodes and successfully deployed all eight services using my own Docker images.
 
 # Task 2 – Azure Managed Services
 
